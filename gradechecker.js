@@ -1,5 +1,5 @@
 
-let studentName = "Melben  Belano";
+let studentName = "Melben Belano";
 let grade = 75;
 
 console.log("Student: " + studentName);

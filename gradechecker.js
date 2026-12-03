@@ -1,6 +1,6 @@
 
 let studentName = "Melben Belano";
-let grade = 75;
+let grade = 95;
 
 console.log("Student: " + studentName);
 console.log("Grade: " + grade);
